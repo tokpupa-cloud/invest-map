@@ -10,15 +10,6 @@ import Overview from "./_components/overview";
 import InvestmentAnalysis from "./_components/investment-analysis";
 
 function Dashboard() {
-  const LeafletMap = useMemo(
-    () =>
-      dynamic(() => import("@/components/Leaflet"), {
-        loading: () => <p>Memuat peta...</p>, // Consider using a more descriptive loading message
-        ssr: false,
-      }),
-    []
-  );
-
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Header */}

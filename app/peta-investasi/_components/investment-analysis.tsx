@@ -14,28 +14,8 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import {
-  HAFeature,
-  HasilAnalysisType,
-  landRights,
-  LandRightsData,
-} from "@/constant/peta";
-import {
-  BarChart3,
-  Building2,
-  DollarSign,
-  MapPin,
-  TrendingUp,
-  Search,
-  Filter,
-  Download,
-  Eye,
-  ArrowUpRight,
-  ArrowDownRight,
-  Users,
-  Factory,
-  Car,
-} from "lucide-react";
+import { HAFeature, HasilAnalysisType, LandRightsData } from "@/constant/peta";
+import { BarChart3, Car, DollarSign } from "lucide-react";
 import dynamic from "next/dynamic";
 import { useEffect, useMemo, useState } from "react";
 
@@ -170,7 +150,6 @@ const InvestmentAnalysis = () => {
   ];
 
   const [selectedStat, setSelectedStat] = useState("pertanian");
-  const [selectedRank, setSelectedRank] = useState("Rendah");
 
   const [landRights, setLandRights] = useState<LandRightsData | null>();
   const [geoJSON, setGeoJSON] = useState<HasilAnalysisType | null>();

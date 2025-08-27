@@ -91,6 +91,7 @@ const Leaflet = ({
   geojson: FeatureCollection;
   selectedFeaturesId: number | undefined;
 }) => {
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const onEachFeature = (feature: any, layer: any) => {
     layer.bindPopup(
       `Pemilik WIUP: ${feature.properties.nama_usaha}\nKomoditas: ${feature.properties.komoditas}`
